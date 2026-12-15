@@ -1,0 +1,61 @@
+{
+  "policy": "Exact geographic (WGS84 lat/lon and UTM) coordinates of unidentified or uncharacterized historic shipwrecks are strictly redacted in accordance with maritime archaeology site-protection best practices.",
+  "targets": [
+    {
+      "target_id": "H13428_4m_S004",
+      "survey_id": "H13428",
+      "bag_file": "H13428_MB_4m_MLLW_3of3.bag",
+      "region": "Off Key West, Florida Straits",
+      "coordinates": "REDACTED",
+      "depth_m": -54.4,
+      "length_m": 37.0,
+      "width_m": 16.0,
+      "aspect_ratio": 2.2,
+      "prominence_m": 3.55,
+      "bathy_snr": 10.0,
+      "quadrant_isolation": 0.99,
+      "nearest_enc_m": 2400.0,
+      "backscatter_300khz_dmax_db": 10.39,
+      "backscatter_300khz_zmax": 7.4,
+      "backscatter_on_hull_dmean_db": 5.20,
+      "morphology": "Intact rectangular steel hull with flat deck plateau and twin ~100 m Gulf Stream scour trenches on flat sandy slope.",
+      "agency_status": "Confirmed unidentified by NOAA Florida Keys National Marine Sanctuary (FKNMS) Maritime Archaeologist Matthew Lawrence (Dec 15, 2026)."
+    },
+    {
+      "target_id": "H13252_200cm_C004",
+      "state_site_id": "20EM203",
+      "survey_id": "H13252",
+      "bag_file": "H13252_MB_2m_LWD_2of3.bag",
+      "region": "West Straits of Mackinac, Lake Michigan",
+      "coordinates": "REDACTED",
+      "depth_m": -31.0,
+      "length_m": 15.4,
+      "width_m": 5.6,
+      "aspect_ratio": 2.7,
+      "prominence_m": 2.27,
+      "bathy_snr": 15.2,
+      "edge_slope_p90_deg": 27.5,
+      "surround_mad_m": 0.15,
+      "nearest_enc_m": 2093.0,
+      "morphology": "Twin parallel vertical hull walls rising +1.2 m and +2.27 m separated by ~5 m on flat silt/clay lakebed, with an adjacent +1.5 m debris cluster ~15 m east.",
+      "agency_status": "Confirmed as unidentified late-19th-century wooden sailing-craft / schooner fragment (Michigan archaeological site 20EM203) by Michigan State Maritime Archaeologist Wayne Lusardi, MI DNR (Dec 15, 2026)."
+    },
+    {
+      "target_id": "E01428_1of1_A005",
+      "survey_id": "E01428",
+      "bag_file": "E01428_MB_4m_MLLW_1of1.bag",
+      "region": "Gulf of Maine / Outer Cape Cod (BOEM Lease Blocks OCS-A 0567/0568)",
+      "coordinates": "REDACTED",
+      "depth_m": -193.9,
+      "length_m": 36.2,
+      "width_m": 16.3,
+      "aspect_ratio": 2.2,
+      "prominence_m": 3.18,
+      "bathy_snr": 13.3,
+      "annulus_isolation_ratio": 9.7,
+      "nearest_enc_m": 8517.0,
+      "morphology": "Coherent multi-pixel symmetric hull-like feature on flat Wilkinson Basin mud with a 200 m+ current-scour wake; requires AUV/ROV or sidescan backscatter to distinguish an unrecorded ~36 m vessel from a large glacial erratic with wake.",
+      "agency_status": "Reported to BOEM Marine Archaeology for confidential Section 106 review (Dec 15, 2026)."
+    }
+  ]
+}
