@@ -1,5 +1,6 @@
 # NOAA NCEI Multibeam Seabed Wreck & ENC-Offset Audit (2026)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25260357.svg)](https://doi.org/10.5281/zenodo.25260357)
 [![License: MIT / CC-BY-4.0](https://img.shields.io/badge/License-MIT%20%2F%20CC--BY--4.0-blue.svg)](LICENSE)
 
 A **coordinate-redacted** open-science audit of **38 public NOAA NCEI Bathymetric Attributed Grid (BAG) multibeam tiles** across **19 NOS hydrographic surveys (`2,731.99 km²`, `0.5–8.0 m` resolution)** spanning the Great Lakes, Florida Straits, US Mid-Atlantic Shelf, and Gulf of Maine.
@@ -45,5 +46,8 @@ python3 -m pytest -v tests/test_audit.py
 ## Citation & AI-Assistance Disclosure
 
 **Author:** Ricardo Pinho (ORCID: `0009-0006-2744-2599`)  
+**Zenodo Version DOI:** `10.5281/zenodo.25260357` (`https://doi.org/10.5281/zenodo.25260357`)  
+**Zenodo Concept DOI:** `10.5281/zenodo.25260356` (`https://doi.org/10.5281/zenodo.25260356`)  
+**Citation:** Pinho, R. (2026). *Coordinate-Redacted NOAA NCEI Multibeam Seabed Wreck & ENC-Offset Audit (2026)* (v1.0.0) [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.25260357  
 **AI-Assistance Disclosure:** Ricardo Pinho directed the research scope, agency outreach, and coordinate-protection policy; AI agents assisted with NOAA API queries, multibeam grid analysis, visualization, and documentation. All calculations, detector gates, and coordinate-redaction invariants were independently checked via a blind clean-room referee (`REFEREE.md`) and `pytest`.  
 **License:** Code under MIT; data tables, figures, and documentation under CC-BY-4.0.
